@@ -1,0 +1,120 @@
+/* --- Configuración General / Estilo Sutil --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fa; /* Fondo claro y suave para que sea sutil */
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Título Superior Izquierda --- */
+.header-menu {
+    padding: 30px 0 0 40px;
+}
+
+.header-menu h1 {
+    font-size: 1.8rem;
+    font-weight: 300; /* Tipografía delgada = elegancia */
+    letter-spacing: 4px;
+    margin: 0;
+    color: #1a1a1a;
+    border-bottom: 2px solid #1a1a1a;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- Contenedor de Tarjetas de Juegos --- */
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.card-juego {
+    background: #ffffff;
+    max-width: 500px;
+    width: 100%;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03); /* Sombra muy suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Protagonismo del hipervínculo */
+.enlace-juego {
+    display: inline-block;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2980b9; /* Azul sutil para enlaces */
+    text-decoration: none;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+/* Juego de opacidades en la descripción */
+.descripcion-juego {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #555;
+    margin: 0;
+    opacity: 0.7; /* Opacidad sutil inicial */
+    transition: opacity 0.3s ease;
+}
+
+/* Efecto hover elegante al interactuar */
+.card-juego:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.card-juego:hover .enlace-juego {
+    color: #3498db; /* Cambia a un azul más vivo */
+}
+
+.card-juego:hover .descripcion-juego {
+    opacity: 1; /* La descripción recupera nitidez */
+}
+
+/* --- Sección del Autor --- */
+.footer-autor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    border-top: 1px solid #eaeaea;
+}
+
+.foto-autor {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /* Foto completamente circular */
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.info-autor p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+.info-autor strong {
+    color: #2c3e50;
+}
+
+.username {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    display: block;
+    margin-top: 2px;
+}
