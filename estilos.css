@@ -3,47 +3,60 @@ body {
     margin: 0;
     padding: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f7f9fa; /* Fondo claro y suave para que sea sutil */
+    background-color: #f7f9fa;
     color: #2c3e50;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
 }
 
-/* --- Título Superior Izquierda --- */
+/* --- Título Superior Izquierda (Resaltado) --- */
 .header-menu {
-    padding: 30px 0 0 40px;
+    padding: 40px 0 0 50px;
 }
 
 .header-menu h1 {
-    font-size: 1.8rem;
-    font-weight: 300; /* Tipografía delgada = elegancia */
-    letter-spacing: 4px;
+    font-size: 2.8rem; /* Tamaño incrementado para mayor impacto visual */
+    font-weight: 800;   /* Mucho más grueso y robusto */
+    letter-spacing: 6px; /* Espaciado expandido elegante */
     margin: 0;
-    color: #1a1a1a;
-    border-bottom: 2px solid #1a1a1a;
-    display: inline-block;
-    padding-bottom: 5px;
+    color: #111111;     /* Color negro puro para máximo contraste */
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
 }
 
-/* --- Contenedor de Tarjetas de Juegos --- */
+/* --- Estructura por Temas y Tarjetas --- */
 .container {
     flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 30px;
+    gap: 40px;
     padding: 40px 20px;
+}
+
+.seccion-tema {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Título asignado a cada tema específico */
+.tema-titulo {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    padding-left: 5px;
 }
 
 .card-juego {
     background: #ffffff;
-    max-width: 500px;
-    width: 100%;
     padding: 25px 30px;
     border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03); /* Sombra muy suave */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -52,7 +65,7 @@ body {
     display: inline-block;
     font-size: 1.25rem;
     font-weight: 600;
-    color: #2980b9; /* Azul sutil para enlaces */
+    color: #2980b9;
     text-decoration: none;
     letter-spacing: 1px;
     margin-bottom: 10px;
@@ -69,18 +82,18 @@ body {
     transition: opacity 0.3s ease;
 }
 
-/* Efecto hover elegante al interactuar */
+/* Efecto hover */
 .card-juego:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
 }
 
 .card-juego:hover .enlace-juego {
-    color: #3498db; /* Cambia a un azul más vivo */
+    color: #3498db;
 }
 
 .card-juego:hover .descripcion-juego {
-    opacity: 1; /* La descripción recupera nitidez */
+    opacity: 1; /* Retoma nitidez al pasar el cursor */
 }
 
 /* --- Sección del Autor --- */
@@ -97,7 +110,7 @@ body {
 .foto-autor {
     width: 60px;
     height: 60px;
-    border-radius: 50%; /* Foto completamente circular */
+    border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
